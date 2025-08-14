@@ -1,0 +1,77 @@
+2025-08-14 13:54:49,993 - utils.logger - INFO - Logging setup completed. Level: INFO, File: E:\Thien_Personal\python\ai-bot-dls\logs\dls_bot_20250814_135449.log
+2025-08-14 13:54:49,993 - __main__ - INFO - ============================================================
+2025-08-14 13:54:49,993 - __main__ - INFO - Dream League Soccer Bot - Starting...
+2025-08-14 13:54:49,993 - __main__ - INFO - ============================================================
+2025-08-14 13:54:49,995 - __main__ - INFO - All required dependencies are available
+2025-08-14 13:54:49,995 - __main__ - INFO - Starting Admin Interface (UI) mode...
+2025-08-14 13:54:49,996 - core.bot_manager - INFO - Bot Manager initialized
+2025-08-14 13:54:49,997 - game_logic.machine_learning - INFO - Initialized basic decision rules
+2025-08-14 13:54:49,997 - game_logic.machine_learning - INFO - Advanced Machine Learning System initialized
+2025-08-14 13:54:49,997 - ui.admin_interface - INFO - Admin Interface initialized
+2025-08-14 13:54:55,614 - core.bot_manager - ERROR - Bot emulator_1 not found
+2025-08-14 13:54:55,614 - core.bot_manager - ERROR - Bot emulator_2 not found
+2025-08-14 13:54:55,614 - core.bot_manager - ERROR - Bot emulator_3 not found
+2025-08-14 13:54:56,170 - core.bot_manager - ERROR - Bot emulator_1 not found
+2025-08-14 13:54:56,171 - core.bot_manager - ERROR - Bot emulator_2 not found
+2025-08-14 13:54:56,172 - core.bot_manager - ERROR - Bot emulator_3 not found
+2025-08-14 13:54:56,470 - core.bot_manager - ERROR - Bot emulator_1 not found
+2025-08-14 13:54:56,470 - core.bot_manager - ERROR - Bot emulator_2 not found
+2025-08-14 13:54:56,470 - core.bot_manager - ERROR - Bot emulator_3 not found
+2025-08-14 13:54:58,582 - core.bot_manager - ERROR - Bot emulator_1 not found
+2025-08-14 13:54:58,583 - core.bot_manager - ERROR - Bot emulator_2 not found
+2025-08-14 13:54:58,583 - core.bot_manager - ERROR - Bot emulator_3 not found
+2025-08-14 13:55:01,071 - emulator.emulator_controller - INFO - Created emulator instance: emulator_1
+2025-08-14 13:55:01,071 - emulator.emulator_controller - ERROR - Emulator executable not found: C:\LDPlayer\LDPlayer9\dnplayer.exe
+2025-08-14 13:55:01,071 - game_logic.game_state_detector - INFO - Reference images loaded successfully
+2025-08-14 13:55:01,071 - game_logic.decision_maker - INFO - Decision maker initialized
+2025-08-14 13:55:01,072 - game_logic.action_executor - INFO - Action executor initialized
+2025-08-14 13:55:01,072 - game_logic.resource_manager - INFO - Resource targets loaded from file
+2025-08-14 13:55:01,072 - game_logic.resource_manager - INFO - Resource Manager initialized
+2025-08-14 13:55:01,072 - game_logic.game_bot - INFO - Game bot initialized: emulator_1
+2025-08-14 13:55:01,072 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 13:55:01,072 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 13:55:01,073 - game_logic.computer_vision - INFO - Computer Vision System initialized
+2025-08-14 13:55:01,073 - game_logic.computer_vision - INFO - Computer Vision System started
+2025-08-14 13:55:01,073 - core.bot_manager - INFO - Created bot: emulator_1 for emulator: emulator_1
+2025-08-14 13:55:01,075 - game_logic.game_bot - ERROR - Emulator window not active
+2025-08-14 13:55:01,075 - core.bot_manager - ERROR - Failed to start bot emulator_1
+2025-08-14 13:55:01,075 - emulator.emulator_controller - INFO - Created emulator instance: emulator_2
+2025-08-14 13:55:01,075 - emulator.emulator_controller - ERROR - Emulator executable not found: C:\LDPlayer\LDPlayer9\dnplayer.exe
+2025-08-14 13:55:01,075 - game_logic.game_state_detector - INFO - Reference images loaded successfully
+2025-08-14 13:55:01,075 - game_logic.decision_maker - INFO - Decision maker initialized
+2025-08-14 13:55:01,076 - game_logic.action_executor - INFO - Action executor initialized
+2025-08-14 13:55:01,076 - game_logic.resource_manager - INFO - Resource targets loaded from file
+2025-08-14 13:55:01,076 - game_logic.resource_manager - INFO - Resource Manager initialized
+2025-08-14 13:55:01,076 - game_logic.game_bot - INFO - Game bot initialized: emulator_2
+2025-08-14 13:55:01,076 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 13:55:01,077 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 13:55:01,077 - game_logic.computer_vision - INFO - Computer Vision System initialized
+2025-08-14 13:55:01,077 - game_logic.computer_vision - INFO - Computer Vision System started
+2025-08-14 13:55:01,077 - core.bot_manager - INFO - Created bot: emulator_2 for emulator: emulator_2
+2025-08-14 13:55:01,077 - game_logic.game_bot - ERROR - Emulator window not active
+2025-08-14 13:55:01,078 - core.bot_manager - ERROR - Failed to start bot emulator_2
+2025-08-14 13:55:01,078 - emulator.emulator_controller - INFO - Created emulator instance: emulator_3
+2025-08-14 13:55:01,078 - emulator.emulator_controller - ERROR - Emulator executable not found: C:\LDPlayer\LDPlayer9\dnplayer.exe
+2025-08-14 13:55:01,078 - game_logic.game_state_detector - INFO - Reference images loaded successfully
+2025-08-14 13:55:01,078 - game_logic.decision_maker - INFO - Decision maker initialized
+2025-08-14 13:55:01,078 - game_logic.action_executor - INFO - Action executor initialized
+2025-08-14 13:55:01,079 - game_logic.resource_manager - INFO - Resource targets loaded from file
+2025-08-14 13:55:01,079 - game_logic.resource_manager - INFO - Resource Manager initialized
+2025-08-14 13:55:01,079 - game_logic.game_bot - INFO - Game bot initialized: emulator_3
+2025-08-14 13:55:01,079 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 13:55:01,079 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 13:55:01,079 - game_logic.computer_vision - INFO - Computer Vision System initialized
+2025-08-14 13:55:01,079 - game_logic.computer_vision - INFO - Computer Vision System started
+2025-08-14 13:55:01,079 - core.bot_manager - INFO - Created bot: emulator_3 for emulator: emulator_3
+2025-08-14 13:55:01,080 - game_logic.game_bot - ERROR - Emulator window not active
+2025-08-14 13:55:01,080 - core.bot_manager - ERROR - Failed to start bot emulator_3
+2025-08-14 13:55:28,390 - game_logic.resource_manager - INFO - Set targets for emulator_1: Gold=123123213, Diamonds=400
+2025-08-14 13:55:28,391 - game_logic.game_bot - INFO - Auto farming enabled for emulator_1
+2025-08-14 13:55:28,392 - game_logic.resource_manager - INFO - Set targets for emulator_2: Gold=123123213, Diamonds=400
+2025-08-14 13:55:28,392 - game_logic.game_bot - INFO - Auto farming enabled for emulator_2
+2025-08-14 13:55:28,392 - game_logic.resource_manager - INFO - Set targets for emulator_3: Gold=123123213, Diamonds=400
+2025-08-14 13:55:28,392 - game_logic.game_bot - INFO - Auto farming enabled for emulator_3
+2025-08-14 13:55:41,197 - core.bot_manager - INFO - Bot emulator_1 stopped successfully
+2025-08-14 13:55:41,198 - core.bot_manager - INFO - Bot emulator_2 stopped successfully
+2025-08-14 13:55:41,198 - core.bot_manager - INFO - Bot emulator_3 stopped successfully
+2025-08-14 13:55:41,212 - __main__ - INFO - Dream League Soccer Bot - Shutdown complete

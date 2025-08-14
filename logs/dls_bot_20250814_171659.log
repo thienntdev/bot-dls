@@ -1,0 +1,22 @@
+2025-08-14 17:16:59,386 - utils.logger - INFO - logger.py:57 - Logging setup completed. Level: INFO, File: E:\Thien_Personal\python\ai-bot-dls\logs\dls_bot_20250814_171659.log
+2025-08-14 17:16:59,386 - __main__ - INFO - main.py:121 - ============================================================
+2025-08-14 17:16:59,387 - __main__ - INFO - main.py:122 - Dream League Soccer Bot - Starting...
+2025-08-14 17:16:59,387 - __main__ - INFO - main.py:123 - ============================================================
+2025-08-14 17:16:59,388 - __main__ - INFO - main.py:55 - All required dependencies are available
+2025-08-14 17:16:59,388 - __main__ - INFO - main.py:143 - Starting Admin Interface (UI) mode...
+2025-08-14 17:16:59,389 - core.bot_manager - INFO - bot_manager.py:56 - Bot Manager initialized
+2025-08-14 17:16:59,389 - game_logic.machine_learning - INFO - machine_learning.py:1416 - Initialized basic decision rules
+2025-08-14 17:16:59,389 - game_logic.machine_learning - INFO - machine_learning.py:999 - Advanced Machine Learning System initialized
+2025-08-14 17:16:59,389 - ui.admin_interface - INFO - admin_interface.py:62 - Admin Interface initialized
+2025-08-14 17:17:14,303 - core.bot_manager - ERROR - bot_manager.py:390 - Emulator instance emulator_1 not found
+2025-08-14 17:17:59,405 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:18:30,828 - core.bot_manager - ERROR - bot_manager.py:390 - Emulator instance 122112 not found
+2025-08-14 17:18:58,246 - core.bot_manager - ERROR - bot_manager.py:390 - Emulator instance d not found
+2025-08-14 17:18:59,420 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:19:59,426 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:20:59,432 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:21:59,439 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:22:59,453 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:23:59,469 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:24:48,753 - __main__ - INFO - main.py:33 - Received signal 2, shutting down gracefully...
+2025-08-14 17:24:48,754 - __main__ - INFO - main.py:187 - Dream League Soccer Bot - Shutdown complete

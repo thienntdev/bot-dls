@@ -1,0 +1,12 @@
+2025-08-14 13:53:39,057 - utils.logger - INFO - Logging setup completed. Level: INFO, File: E:\Thien_Personal\python\ai-bot-dls\logs\dls_bot_20250814_135339.log
+2025-08-14 13:53:39,057 - __main__ - INFO - ============================================================
+2025-08-14 13:53:39,057 - __main__ - INFO - Dream League Soccer Bot - Starting...
+2025-08-14 13:53:39,057 - __main__ - INFO - ============================================================
+2025-08-14 13:53:39,060 - __main__ - INFO - All required dependencies are available
+2025-08-14 13:53:39,060 - __main__ - INFO - Starting Admin Interface (UI) mode...
+2025-08-14 13:53:39,060 - core.bot_manager - INFO - Bot Manager initialized
+2025-08-14 13:53:39,061 - game_logic.machine_learning - INFO - Initialized basic decision rules
+2025-08-14 13:53:39,061 - game_logic.machine_learning - INFO - Advanced Machine Learning System initialized
+2025-08-14 13:53:39,061 - ui.admin_interface - INFO - Admin Interface initialized
+2025-08-14 13:53:53,118 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-08-14 13:53:53,118 - __main__ - INFO - Dream League Soccer Bot - Shutdown complete

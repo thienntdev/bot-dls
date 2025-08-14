@@ -1,0 +1,207 @@
+2025-08-14 15:40:01,266 - utils.logger - INFO - Logging setup completed. Level: INFO, File: E:\Thien_Personal\python\ai-bot-dls\logs\dls_bot_20250814_154001.log
+2025-08-14 15:40:01,266 - __main__ - INFO - ============================================================
+2025-08-14 15:40:01,266 - __main__ - INFO - Dream League Soccer Bot - Starting...
+2025-08-14 15:40:01,266 - __main__ - INFO - ============================================================
+2025-08-14 15:40:01,267 - __main__ - INFO - All required dependencies are available
+2025-08-14 15:40:01,267 - __main__ - INFO - Configuration loaded successfully
+2025-08-14 15:40:01,268 - __main__ - INFO - All required directories created/verified
+2025-08-14 15:40:01,268 - utils.performance_monitor - INFO - Performance Monitor initialized
+2025-08-14 15:40:01,269 - utils.performance_monitor - INFO - Performance monitoring started
+2025-08-14 15:40:01,269 - __main__ - INFO - System initialized successfully
+2025-08-14 15:40:01,269 - core.bot_manager - INFO - Bot Manager initialized
+2025-08-14 15:40:01,269 - emulator.emulator_controller - INFO - Created emulator instance: emulator_1
+2025-08-14 15:40:01,270 - emulator.emulator_controller - ERROR - Emulator executable not found: C:\LDPlayer\LDPlayer9\dnplayer.exe
+2025-08-14 15:40:01,270 - game_logic.game_state_detector - INFO - Reference images loaded successfully
+2025-08-14 15:40:01,270 - game_logic.decision_maker - INFO - Decision maker initialized
+2025-08-14 15:40:01,270 - game_logic.action_executor - INFO - Action executor initialized
+2025-08-14 15:40:01,271 - game_logic.resource_manager - INFO - Resource targets loaded from file
+2025-08-14 15:40:01,271 - game_logic.resource_manager - INFO - Resource Manager initialized
+2025-08-14 15:40:01,271 - game_logic.game_bot - INFO - Game bot initialized: bot_1
+2025-08-14 15:40:01,271 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 15:40:01,271 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 15:40:01,271 - game_logic.computer_vision - INFO - Computer Vision System initialized
+2025-08-14 15:40:01,272 - game_logic.computer_vision - INFO - Computer Vision System started
+2025-08-14 15:40:01,272 - core.bot_manager - INFO - Created bot: bot_1 for emulator: emulator_1
+2025-08-14 15:40:01,272 - emulator.emulator_controller - INFO - Created emulator instance: emulator_2
+2025-08-14 15:40:01,272 - emulator.emulator_controller - ERROR - Emulator executable not found: C:\LDPlayer\LDPlayer9\dnplayer.exe
+2025-08-14 15:40:01,273 - game_logic.game_state_detector - INFO - Reference images loaded successfully
+2025-08-14 15:40:01,273 - game_logic.decision_maker - INFO - Decision maker initialized
+2025-08-14 15:40:01,273 - game_logic.action_executor - INFO - Action executor initialized
+2025-08-14 15:40:01,273 - game_logic.resource_manager - INFO - Resource targets loaded from file
+2025-08-14 15:40:01,273 - game_logic.resource_manager - INFO - Resource Manager initialized
+2025-08-14 15:40:01,273 - game_logic.game_bot - INFO - Game bot initialized: bot_2
+2025-08-14 15:40:01,274 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 15:40:01,274 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 15:40:01,274 - game_logic.computer_vision - INFO - Computer Vision System initialized
+2025-08-14 15:40:01,274 - game_logic.computer_vision - INFO - Computer Vision System started
+2025-08-14 15:40:01,274 - core.bot_manager - INFO - Created bot: bot_2 for emulator: emulator_2
+2025-08-14 15:40:01,275 - emulator.emulator_controller - INFO - Created emulator instance: emulator_3
+2025-08-14 15:40:01,275 - emulator.emulator_controller - ERROR - Emulator executable not found: C:\LDPlayer\LDPlayer9\dnplayer.exe
+2025-08-14 15:40:01,275 - game_logic.game_state_detector - INFO - Reference images loaded successfully
+2025-08-14 15:40:01,275 - game_logic.decision_maker - INFO - Decision maker initialized
+2025-08-14 15:40:01,275 - game_logic.action_executor - INFO - Action executor initialized
+2025-08-14 15:40:01,276 - game_logic.resource_manager - INFO - Resource targets loaded from file
+2025-08-14 15:40:01,276 - game_logic.resource_manager - INFO - Resource Manager initialized
+2025-08-14 15:40:01,276 - game_logic.game_bot - INFO - Game bot initialized: bot_3
+2025-08-14 15:40:01,276 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 15:40:01,276 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 15:40:01,276 - game_logic.computer_vision - INFO - Computer Vision System initialized
+2025-08-14 15:40:01,276 - game_logic.computer_vision - INFO - Computer Vision System started
+2025-08-14 15:40:01,276 - core.bot_manager - INFO - Created bot: bot_3 for emulator: emulator_3
+2025-08-14 15:40:01,277 - emulator.emulator_controller - INFO - Created emulator instance: emulator_4
+2025-08-14 15:40:01,277 - emulator.emulator_controller - ERROR - Emulator executable not found: C:\LDPlayer\LDPlayer9\dnplayer.exe
+2025-08-14 15:40:01,277 - game_logic.game_state_detector - INFO - Reference images loaded successfully
+2025-08-14 15:40:01,278 - game_logic.decision_maker - INFO - Decision maker initialized
+2025-08-14 15:40:01,278 - game_logic.action_executor - INFO - Action executor initialized
+2025-08-14 15:40:01,278 - game_logic.resource_manager - INFO - Resource targets loaded from file
+2025-08-14 15:40:01,278 - game_logic.resource_manager - INFO - Resource Manager initialized
+2025-08-14 15:40:01,278 - game_logic.game_bot - INFO - Game bot initialized: bot_4
+2025-08-14 15:40:01,279 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 15:40:01,279 - game_logic.computer_vision - INFO - Loaded 0 player templates
+2025-08-14 15:40:01,279 - game_logic.computer_vision - INFO - Computer Vision System initialized
+2025-08-14 15:40:01,279 - game_logic.computer_vision - INFO - Computer Vision System started
+2025-08-14 15:40:01,279 - core.bot_manager - INFO - Created bot: bot_4 for emulator: emulator_4
+2025-08-14 15:40:01,280 - game_logic.game_bot - ERROR - Emulator window not active
+2025-08-14 15:40:01,280 - core.bot_manager - ERROR - Failed to start bot bot_1
+2025-08-14 15:40:02,291 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 89.8%
+2025-08-14 15:40:02,291 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 850.0%
+2025-08-14 15:40:03,290 - game_logic.game_bot - ERROR - Emulator window not active
+2025-08-14 15:40:03,290 - core.bot_manager - ERROR - Failed to start bot bot_2
+2025-08-14 15:40:05,304 - game_logic.game_bot - ERROR - Emulator window not active
+2025-08-14 15:40:05,304 - core.bot_manager - ERROR - Failed to start bot bot_3
+2025-08-14 15:40:07,316 - game_logic.game_bot - ERROR - Emulator window not active
+2025-08-14 15:40:07,316 - core.bot_manager - ERROR - Failed to start bot bot_4
+2025-08-14 15:41:01,275 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:41:03,327 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 91.0%
+2025-08-14 15:41:03,327 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 340.0%
+2025-08-14 15:42:01,289 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:42:04,366 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 93.6%
+2025-08-14 15:42:04,366 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 300.0%
+2025-08-14 15:43:01,292 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:43:05,405 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 94.8%
+2025-08-14 15:43:05,405 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 380.0%
+2025-08-14 15:44:01,306 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:44:06,429 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 97.3%
+2025-08-14 15:44:06,430 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 280.0%
+2025-08-14 15:45:01,317 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:45:07,473 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 93.1%
+2025-08-14 15:45:07,474 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 290.0%
+2025-08-14 15:46:01,331 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:46:08,505 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 98.0%
+2025-08-14 15:46:08,505 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 530.0%
+2025-08-14 15:47:01,346 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:47:09,539 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 97.1%
+2025-08-14 15:47:09,540 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 230.0%
+2025-08-14 15:48:01,361 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:48:10,558 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 98.2%
+2025-08-14 15:48:10,558 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 560.0%
+2025-08-14 15:49:01,362 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:49:11,580 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 94.3%
+2025-08-14 15:49:11,581 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 350.0%
+2025-08-14 15:50:01,365 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:50:12,601 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.7%
+2025-08-14 15:50:12,601 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 500.0%
+2025-08-14 15:51:01,366 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:51:13,635 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 94.6%
+2025-08-14 15:51:13,635 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 360.0%
+2025-08-14 15:52:01,374 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:52:14,668 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.5%
+2025-08-14 15:52:14,668 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 360.0%
+2025-08-14 15:53:01,390 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:53:15,693 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.6%
+2025-08-14 15:53:15,693 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 290.0%
+2025-08-14 15:54:01,404 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:54:16,730 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 91.6%
+2025-08-14 15:54:16,730 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 330.0%
+2025-08-14 15:55:01,417 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:55:17,758 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 97.0%
+2025-08-14 15:55:17,758 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 570.0%
+2025-08-14 15:56:01,419 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:56:18,797 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.9%
+2025-08-14 15:56:18,797 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 380.0%
+2025-08-14 15:57:01,427 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:57:19,836 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 97.5%
+2025-08-14 15:57:19,836 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 300.0%
+2025-08-14 15:58:01,442 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:58:20,865 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.7%
+2025-08-14 15:58:20,865 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 270.0%
+2025-08-14 15:59:01,444 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 15:59:21,888 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 94.9%
+2025-08-14 15:59:21,888 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 280.0%
+2025-08-14 16:00:01,450 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:00:22,927 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 94.4%
+2025-08-14 16:00:22,927 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 630.0%
+2025-08-14 16:01:01,464 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:01:23,950 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.1%
+2025-08-14 16:01:23,950 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 390.0%
+2025-08-14 16:02:01,471 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:02:24,971 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.1%
+2025-08-14 16:02:24,972 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 240.0%
+2025-08-14 16:03:01,475 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:03:26,009 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.6%
+2025-08-14 16:03:26,009 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 320.0%
+2025-08-14 16:04:01,490 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:04:27,033 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 93.0%
+2025-08-14 16:04:27,033 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 230.0%
+2025-08-14 16:05:01,504 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:05:28,047 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 93.6%
+2025-08-14 16:05:28,047 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 260.0%
+2025-08-14 16:06:01,514 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:06:29,063 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.7%
+2025-08-14 16:06:29,064 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 490.0%
+2025-08-14 16:07:01,522 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:07:30,088 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.8%
+2025-08-14 16:07:30,088 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 360.0%
+2025-08-14 16:08:01,531 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:08:31,119 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 95.7%
+2025-08-14 16:08:31,119 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 530.0%
+2025-08-14 16:09:01,543 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:09:32,156 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 93.1%
+2025-08-14 16:09:32,156 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 100.0%
+2025-08-14 16:10:01,551 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:10:33,196 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 94.7%
+2025-08-14 16:10:33,196 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 310.0%
+2025-08-14 16:11:01,561 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:11:34,223 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 94.6%
+2025-08-14 16:11:34,223 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 260.0%
+2025-08-14 16:12:01,570 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:12:35,244 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 97.1%
+2025-08-14 16:12:35,244 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 280.0%
+2025-08-14 16:13:01,583 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:13:36,271 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.0%
+2025-08-14 16:13:36,271 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 250.0%
+2025-08-14 16:14:01,594 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:14:37,305 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.1%
+2025-08-14 16:14:37,306 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 210.0%
+2025-08-14 16:15:01,604 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:15:38,341 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 95.8%
+2025-08-14 16:15:38,342 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 210.0%
+2025-08-14 16:16:01,615 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:16:39,365 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.6%
+2025-08-14 16:16:39,365 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 440.0%
+2025-08-14 16:17:01,623 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:17:40,398 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 95.2%
+2025-08-14 16:17:40,398 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 340.0%
+2025-08-14 16:18:01,633 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:18:41,422 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.0%
+2025-08-14 16:18:41,423 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 380.0%
+2025-08-14 16:19:01,639 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:19:42,465 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 95.1%
+2025-08-14 16:19:42,465 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 400.0%
+2025-08-14 16:20:01,640 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:20:43,494 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.1%
+2025-08-14 16:20:43,494 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 210.0%
+2025-08-14 16:21:01,654 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:21:44,521 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 97.0%
+2025-08-14 16:21:44,522 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 310.0%
+2025-08-14 16:22:01,656 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:22:45,548 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 97.1%
+2025-08-14 16:22:45,548 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 190.0%
+2025-08-14 16:23:01,665 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:23:46,581 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 96.9%
+2025-08-14 16:23:46,581 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 180.0%
+2025-08-14 16:24:01,674 - core.central_data_collector - INFO - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 16:24:47,615 - utils.performance_monitor - WARNING - Performance Alert: High memory usage: 95.2%
+2025-08-14 16:24:47,615 - utils.performance_monitor - WARNING - Performance Alert: High CPU usage: 560.0%
+2025-08-14 16:25:01,137 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-08-14 16:25:01,138 - __main__ - INFO - Dream League Soccer Bot - Shutdown complete

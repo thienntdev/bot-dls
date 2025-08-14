@@ -1,0 +1,69 @@
+2025-08-14 17:24:51,098 - utils.logger - INFO - logger.py:57 - Logging setup completed. Level: INFO, File: E:\Thien_Personal\python\ai-bot-dls\logs\dls_bot_20250814_172451.log
+2025-08-14 17:24:51,098 - __main__ - INFO - main.py:121 - ============================================================
+2025-08-14 17:24:51,098 - __main__ - INFO - main.py:122 - Dream League Soccer Bot - Starting...
+2025-08-14 17:24:51,098 - __main__ - INFO - main.py:123 - ============================================================
+2025-08-14 17:24:51,100 - __main__ - INFO - main.py:55 - All required dependencies are available
+2025-08-14 17:24:51,100 - __main__ - INFO - main.py:143 - Starting Admin Interface (UI) mode...
+2025-08-14 17:24:51,102 - core.bot_manager - INFO - bot_manager.py:56 - Bot Manager initialized
+2025-08-14 17:24:51,103 - game_logic.machine_learning - INFO - machine_learning.py:1416 - Initialized basic decision rules
+2025-08-14 17:24:51,103 - game_logic.machine_learning - INFO - machine_learning.py:999 - Advanced Machine Learning System initialized
+2025-08-14 17:24:51,103 - ui.admin_interface - INFO - admin_interface.py:62 - Admin Interface initialized
+2025-08-14 17:24:57,586 - emulator.emulator_controller - INFO - emulator_controller.py:418 - Created emulator instance: emulator_1
+2025-08-14 17:24:57,587 - emulator.emulator_controller - ERROR - emulator_controller.py:79 - Emulator executable not found: C:\\LDPlayer\\LDPlayer9\\dnplayer.exe
+2025-08-14 17:24:57,587 - game_logic.game_state_detector - INFO - game_state_detector.py:80 - Reference images loaded successfully
+2025-08-14 17:24:57,588 - game_logic.decision_maker - INFO - decision_maker.py:54 - Decision maker initialized
+2025-08-14 17:24:57,589 - game_logic.action_executor - INFO - action_executor.py:65 - Action executor initialized
+2025-08-14 17:24:57,589 - game_logic.resource_manager - INFO - resource_manager.py:43 - Resource targets loaded from file
+2025-08-14 17:24:57,590 - game_logic.resource_manager - INFO - resource_manager.py:33 - Resource Manager initialized
+2025-08-14 17:24:57,590 - game_logic.game_bot - INFO - game_bot.py:66 - Game bot initialized: emulator_1
+2025-08-14 17:24:57,590 - game_logic.computer_vision - INFO - computer_vision.py:86 - Loaded 0 player templates
+2025-08-14 17:24:57,591 - game_logic.computer_vision - INFO - computer_vision.py:86 - Loaded 0 player templates
+2025-08-14 17:24:57,591 - game_logic.computer_vision - INFO - computer_vision.py:838 - Computer Vision System initialized
+2025-08-14 17:24:57,591 - game_logic.computer_vision - INFO - computer_vision.py:845 - Computer Vision System started
+2025-08-14 17:24:57,591 - core.bot_manager - INFO - bot_manager.py:114 - Created bot: emulator_1 for emulator: emulator_1
+2025-08-14 17:24:57,592 - game_logic.game_bot - ERROR - game_bot.py:100 - Emulator window not active
+2025-08-14 17:24:57,592 - core.bot_manager - ERROR - bot_manager.py:143 - Failed to start bot emulator_1
+2025-08-14 17:24:57,593 - emulator.emulator_controller - INFO - emulator_controller.py:418 - Created emulator instance: emulator_2
+2025-08-14 17:24:57,593 - emulator.emulator_controller - ERROR - emulator_controller.py:79 - Emulator executable not found: C:\\LDPlayer\\LDPlayer9\\dnplayer.exe
+2025-08-14 17:24:57,593 - game_logic.game_state_detector - INFO - game_state_detector.py:80 - Reference images loaded successfully
+2025-08-14 17:24:57,593 - game_logic.decision_maker - INFO - decision_maker.py:54 - Decision maker initialized
+2025-08-14 17:24:57,594 - game_logic.action_executor - INFO - action_executor.py:65 - Action executor initialized
+2025-08-14 17:24:57,594 - game_logic.resource_manager - INFO - resource_manager.py:43 - Resource targets loaded from file
+2025-08-14 17:24:57,594 - game_logic.resource_manager - INFO - resource_manager.py:33 - Resource Manager initialized
+2025-08-14 17:24:57,594 - game_logic.game_bot - INFO - game_bot.py:66 - Game bot initialized: emulator_2
+2025-08-14 17:24:57,594 - game_logic.computer_vision - INFO - computer_vision.py:86 - Loaded 0 player templates
+2025-08-14 17:24:57,595 - game_logic.computer_vision - INFO - computer_vision.py:86 - Loaded 0 player templates
+2025-08-14 17:24:57,595 - game_logic.computer_vision - INFO - computer_vision.py:838 - Computer Vision System initialized
+2025-08-14 17:24:57,595 - game_logic.computer_vision - INFO - computer_vision.py:845 - Computer Vision System started
+2025-08-14 17:24:57,595 - core.bot_manager - INFO - bot_manager.py:114 - Created bot: emulator_2 for emulator: emulator_2
+2025-08-14 17:24:57,596 - game_logic.game_bot - ERROR - game_bot.py:100 - Emulator window not active
+2025-08-14 17:24:57,596 - core.bot_manager - ERROR - bot_manager.py:143 - Failed to start bot emulator_2
+2025-08-14 17:24:57,596 - emulator.emulator_controller - INFO - emulator_controller.py:418 - Created emulator instance: emulator_3
+2025-08-14 17:24:57,596 - emulator.emulator_controller - ERROR - emulator_controller.py:79 - Emulator executable not found: C:\\LDPlayer\\LDPlayer9\\dnplayer.exe
+2025-08-14 17:24:57,596 - game_logic.game_state_detector - INFO - game_state_detector.py:80 - Reference images loaded successfully
+2025-08-14 17:24:57,596 - game_logic.decision_maker - INFO - decision_maker.py:54 - Decision maker initialized
+2025-08-14 17:24:57,597 - game_logic.action_executor - INFO - action_executor.py:65 - Action executor initialized
+2025-08-14 17:24:57,597 - game_logic.resource_manager - INFO - resource_manager.py:43 - Resource targets loaded from file
+2025-08-14 17:24:57,597 - game_logic.resource_manager - INFO - resource_manager.py:33 - Resource Manager initialized
+2025-08-14 17:24:57,597 - game_logic.game_bot - INFO - game_bot.py:66 - Game bot initialized: emulator_3
+2025-08-14 17:24:57,598 - game_logic.computer_vision - INFO - computer_vision.py:86 - Loaded 0 player templates
+2025-08-14 17:24:57,598 - game_logic.computer_vision - INFO - computer_vision.py:86 - Loaded 0 player templates
+2025-08-14 17:24:57,598 - game_logic.computer_vision - INFO - computer_vision.py:838 - Computer Vision System initialized
+2025-08-14 17:24:57,598 - game_logic.computer_vision - INFO - computer_vision.py:845 - Computer Vision System started
+2025-08-14 17:24:57,598 - core.bot_manager - INFO - bot_manager.py:114 - Created bot: emulator_3 for emulator: emulator_3
+2025-08-14 17:24:57,599 - game_logic.game_bot - ERROR - game_bot.py:100 - Emulator window not active
+2025-08-14 17:24:57,599 - core.bot_manager - ERROR - bot_manager.py:143 - Failed to start bot emulator_3
+2025-08-14 17:25:51,105 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:26:51,119 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:27:51,121 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:28:51,127 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:29:51,130 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:30:51,133 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:31:51,136 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:32:51,148 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:33:51,159 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:34:51,174 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:35:51,178 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:36:51,187 - core.central_data_collector - INFO - central_data_collector.py:47 - Central data saved to E:\Thien_Personal\python\ai-bot-dls\data\central_data.json
+2025-08-14 17:37:27,939 - __main__ - INFO - main.py:33 - Received signal 2, shutting down gracefully...
+2025-08-14 17:37:27,939 - __main__ - INFO - main.py:187 - Dream League Soccer Bot - Shutdown complete
